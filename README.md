@@ -1,0 +1,151 @@
+# مكتبة astor للغة APL
+
+مكتبة astor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `astor`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل astor
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد astor
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `astor`، فلازم تكون متسطبة:
+
+```
+pip install astor
+```
+
+## الكلمات اللي بتضيفها
+
+**121 عنصراً عربياً** (الدوال: 120، الثوابت: 1).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `استور_تري_والك_تري_والك` | `astor.tree_walk.TreeWalk` | دالة |
+| `استور_تري_والك_تري_والك_ريبلاك` | `astor.tree_walk.TreeWalk.replace` | دالة |
+| `استور_تري_والك_تري_والك_سيتوب` | `astor.tree_walk.TreeWalk.setup` | دالة |
+| `استور_تري_والك_تري_والك_والك` | `astor.tree_walk.TreeWalk.walk` | دالة |
+| `استور_تري_والك_ميتا_سطّح` | `astor.tree_walk.MetaFlatten` | دالة |
+| `استور_رتريب_اوت_بريب` | `astor.rtrip.out_prep` | دالة |
+| `استور_رتريب_كونفيرت` | `astor.rtrip.convert` | دالة |
+| `استور_رتريب_وساج` | `astor.rtrip.usage` | دالة |
+| `استور_ساورك_ريبر_أضف_بارينس` | `astor.source_repr.add_parens` | دالة |
+| `استور_ساورك_ريبر_بريتي_ساورك` | `astor.source_repr.pretty_source` | دالة |
+| `استور_ساورك_ريبر_جلب_اسيجن_جراوبس` | `astor.source_repr.get_assign_groups` | دالة |
+| `استور_ساورك_ريبر_ديليميتير_جراوبس` | `astor.source_repr.delimiter_groups` | دالة |
+| `استور_ساورك_ريبر_عدد` | `astor.source_repr.count` | دالة |
+| `استور_ساورك_ريبر_قسّم_أسطر` | `astor.source_repr.split_lines` | دالة |
+| `استور_ساورك_ريبر_قسّم_جمّع` | `astor.source_repr.split_group` | دالة |
+| `استور_ساورك_ريبر_وراب_سطر` | `astor.source_repr.wrap_line` | دالة |
+| `استور_كود_جين_إلى_ساورك` | `astor.code_gen.to_source` | دالة |
+| `استور_كود_جين_بريسيدينك_سيتير` | `astor.code_gen.precedence_setter` | دالة |
+| `استور_كود_جين_ديليميت` | `astor.code_gen.Delimit` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور` | `astor.code_gen.SourceGenerator` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_بودي` | `astor.code_gen.SourceGenerator.body` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_بودي_ور_يلس` | `astor.code_gen.SourceGenerator.body_or_else` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_ديكوراتورس` | `astor.code_gen.SourceGenerator.decorators` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_ديليميت` | `astor.code_gen.SourceGenerator.delimit` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_ستاتيمينت` | `astor.code_gen.SourceGenerator.statement` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فاصلة_قائمة` | `astor.code_gen.SourceGenerator.comma_list` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اتريبوت` | `astor.code_gen.SourceGenerator.visit_Attribute` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_احذف` | `astor.code_gen.SourceGenerator.visit_Delete` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ارج` | `astor.code_gen.SourceGenerator.visit_arg` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ارجومينتس` | `astor.code_gen.SourceGenerator.visit_arguments` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_استدعاء` | `astor.code_gen.SourceGenerator.visit_Call` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسم` | `astor.code_gen.SourceGenerator.visit_Name` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسم_كونستانت` | `astor.code_gen.SourceGenerator.visit_NameConstant` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسيجن` | `astor.code_gen.SourceGenerator.visit_Assign` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسيرت` | `astor.code_gen.SourceGenerator.visit_Assert` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسينك_فور` | `astor.code_gen.SourceGenerator.visit_AsyncFor` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسينك_فونكتيون_ديف` | `astor.code_gen.SourceGenerator.visit_AsyncFunctionDef` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اسينك_ويث` | `astor.code_gen.SourceGenerator.visit_AsyncWith` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_الياس` | `astor.code_gen.SourceGenerator.visit_alias` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ان_اسيجن` | `astor.code_gen.SourceGenerator.visit_AnnAssign` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اوج_اسيجن` | `astor.code_gen.SourceGenerator.visit_AugAssign` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_اويت` | `astor.code_gen.SourceGenerator.visit_Await` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_باس` | `astor.code_gen.SourceGenerator.visit_Pass` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_بايتات` | `astor.code_gen.SourceGenerator.visit_Bytes` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_بريك` | `astor.code_gen.SourceGenerator.visit_Break` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_برينت` | `astor.code_gen.SourceGenerator.visit_Print` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_بين_وب` | `astor.code_gen.SourceGenerator.visit_BinOp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_تري` | `astor.code_gen.SourceGenerator.visit_Try` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_تري_فينالي` | `astor.code_gen.SourceGenerator.visit_TryFinally` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_تري_يكسيبت` | `astor.code_gen.SourceGenerator.visit_TryExcept` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_جلوبال` | `astor.code_gen.SourceGenerator.visit_Global` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_جوينيد_نص` | `astor.code_gen.SourceGenerator.visit_JoinedStr` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_جينيراتور_يكسب` | `astor.code_gen.SourceGenerator.visit_GeneratorExp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ريبر` | `astor.code_gen.SourceGenerator.visit_Repr` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ريتورن` | `astor.code_gen.SourceGenerator.visit_Return` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ريس` | `astor.code_gen.SourceGenerator.visit_Raise` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ستاريد` | `astor.code_gen.SourceGenerator.visit_Starred` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_سوبسكريبت` | `astor.code_gen.SourceGenerator.visit_Subscript` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_شريحة` | `astor.code_gen.SourceGenerator.visit_Slice` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_صف` | `astor.code_gen.SourceGenerator.visit_Tuple` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ضبط` | `astor.code_gen.SourceGenerator.visit_Set` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ضبط_كومب` | `astor.code_gen.SourceGenerator.visit_SetComp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_فهرس` | `astor.code_gen.SourceGenerator.visit_Index` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_فور` | `astor.code_gen.SourceGenerator.visit_For` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_فونكتيون_ديف` | `astor.code_gen.SourceGenerator.visit_FunctionDef` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_قائمة` | `astor.code_gen.SourceGenerator.visit_List` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_قائمة_كومب` | `astor.code_gen.SourceGenerator.visit_ListComp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_قاموس` | `astor.code_gen.SourceGenerator.visit_Dict` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_قاموس_كومب` | `astor.code_gen.SourceGenerator.visit_DictComp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_كلاس_ديف` | `astor.code_gen.SourceGenerator.visit_ClassDef` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_كومبار` | `astor.code_gen.SourceGenerator.visit_Compare` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_كومبريهينسيون` | `astor.code_gen.SourceGenerator.visit_comprehension` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_كونتينوي` | `astor.code_gen.SourceGenerator.visit_Continue` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_كونستانت` | `astor.code_gen.SourceGenerator.visit_Constant` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_لامبدا` | `astor.code_gen.SourceGenerator.visit_Lambda` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_منطقي_وب` | `astor.code_gen.SourceGenerator.visit_BoolOp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_مودول` | `astor.code_gen.SourceGenerator.visit_Module` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ناميد_يكسبر` | `astor.code_gen.SourceGenerator.visit_NamedExpr` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_نص` | `astor.code_gen.SourceGenerator.visit_Str` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_نوم` | `astor.code_gen.SourceGenerator.visit_Num` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_نونلوكال` | `astor.code_gen.SourceGenerator.visit_Nonlocal` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_وناري_وب` | `astor.code_gen.SourceGenerator.visit_UnaryOp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_وهيل` | `astor.code_gen.SourceGenerator.visit_While` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ويث` | `astor.code_gen.SourceGenerator.visit_With` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ويثيتيم` | `astor.code_gen.SourceGenerator.visit_withitem` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يف` | `astor.code_gen.SourceGenerator.visit_If` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يف_يكسب` | `astor.code_gen.SourceGenerator.visit_IfExp` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يكسبر` | `astor.code_gen.SourceGenerator.visit_Expr` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يكسبريسيون` | `astor.code_gen.SourceGenerator.visit_Expression` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يكست_شريحة` | `astor.code_gen.SourceGenerator.visit_ExtSlice` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يكسيبت_هاندلير` | `astor.code_gen.SourceGenerator.visit_ExceptHandler` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يكسيك` | `astor.code_gen.SourceGenerator.visit_Exec` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يلد` | `astor.code_gen.SourceGenerator.visit_Yield` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يلد_فروم` | `astor.code_gen.SourceGenerator.visit_YieldFrom` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يليبسيس` | `astor.code_gen.SourceGenerator.visit_Ellipsis` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يمبورت` | `astor.code_gen.SourceGenerator.visit_Import` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_يمبورت_فروم` | `astor.code_gen.SourceGenerator.visit_ImportFrom` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_فيسيت_ينتيراكتيف` | `astor.code_gen.SourceGenerator.visit_Interactive` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_كونديتيونال_اكتب` | `astor.code_gen.SourceGenerator.conditional_write` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_نيولين` | `astor.code_gen.SourceGenerator.newline` | دالة |
+| `استور_كود_جين_ساورك_جينيراتور_يلس_بودي` | `astor.code_gen.SourceGenerator.else_body` | دالة |
+| `استور_ملف_وتيل_كود_إلى_است` | `astor.file_util.CodeToAst` | دالة |
+| `استور_ملف_وتيل_كود_إلى_است_بارس_ملف` | `astor.file_util.CodeToAst.parse_file` | دالة |
+| `استور_ملف_وتيل_كود_إلى_است_جد_بي_فيليس` | `astor.file_util.CodeToAst.find_py_files` | دالة |
+| `استور_ملف_وتيل_كود_إلى_است_جلب_ملف_معلومات` | `astor.file_util.CodeToAst.get_file_info` | دالة |
+| `استور_نص_ريبر_بريتي_نص` | `astor.string_repr.pretty_string` | دالة |
+| `استور_نص_ريبر_سبيسيال_ونيكود` | `astor.string_repr.special_unicode` | دالة |
+| `استور_نص_ريبر_نص_تريبليكوت_ريبر` | `astor.string_repr.string_triplequote_repr` | دالة |
+| `استور_نود_وتيل_الو_است_كومباريسون` | `astor.node_util.allow_ast_comparison` | دالة |
+| `استور_نود_وتيل_تكرار_نود` | `astor.node_util.iter_node` | دالة |
+| `استور_نود_وتيل_ستريب_تري` | `astor.node_util.strip_tree` | دالة |
+| `استور_نود_وتيل_فاست_كومبار` | `astor.node_util.fast_compare` | دالة |
+| `استور_نود_وتيل_فرّغ_تري` | `astor.node_util.dump_tree` | دالة |
+| `استور_نود_وتيل_نون_يكسيستينت` | `astor.node_util.NonExistent` | دالة |
+| `استور_نود_وتيل_يكسبليسيت_نود_فيسيتور` | `astor.node_util.ExplicitNodeVisitor` | دالة |
+| `استور_نود_وتيل_يكسبليسيت_نود_فيسيتور_ابورت_فيسيت` | `astor.node_util.ExplicitNodeVisitor.abort_visit` | دالة |
+| `استور_نود_وتيل_يكسبليسيت_نود_فيسيتور_فيسيت` | `astor.node_util.ExplicitNodeVisitor.visit` | دالة |
+| `استور_وب_وتيل_بريسيدينك` | `astor.op_util.Precedence` | دالة |
+| `استور_وب_وتيل_جلب_وب_بريسيدينك` | `astor.op_util.get_op_precedence` | دالة |
+| `استور_وب_وتيل_جلب_وب_سيمبول` | `astor.op_util.get_op_symbol` | دالة |
+| `استور_ROOT` | `astor.ROOT` | ثابت |
