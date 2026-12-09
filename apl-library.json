@@ -1,20 +1,20 @@
 {
-  "name": "astor",
-  "package": "astor",
-  "version": "1.0.0",
-  "title": "مكتبة astor — مكتبة astor للغة APL للغة APL",
-  "description": "مكتبة astor للغة APL. كلمات عربية للغة APL تلف حزمة astor.",
-  "entry": "astor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "astor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "astor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-astor"
+ "name": "astor",
+ "package": "astor",
+ "version": "1.0.0",
+ "title": "مكتبة astor للغة APL",
+ "description": "مكتبة astor للغة APL. كلمات عربية للغة APL تلف حزمة astor.",
+ "entry": "astor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "astor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "astor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-astor"
 }
